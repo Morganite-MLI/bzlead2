@@ -11,7 +11,7 @@ Lead is common near the starting area, but does not scale as much with distance 
 If you enjoy vanilla Factorio but want something a little bit more complex, try out this mod! See Titanium for a similar mod with more of a "mid game" focus.
 
 ## Credits
-- Brevven ([Original mod](https://mods.factorio.com/mod/bzcarbon))
+- Brevven ([Original mod](https://mods.factorio.com/mod/bzlead))
 - [cackling fiend](https://mods.factorio.com/user/cackling.fiend) (mod integrations and maintenance)
 - [snouz](https://github.com/snouz) (graphics)
 
