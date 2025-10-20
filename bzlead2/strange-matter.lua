@@ -1,8 +1,8 @@
-local util = require("__bzlead__.data-util");
+local util = require("data-util");
 
 
 local ore = "lead-ore"
-local ore_icon = "__bzlead__/graphics/icons/lead-ore.png"
+local ore_icon = "__bzlead2__/graphics/icons/lead-ore.png"
 
 if mods["StrangeMatter"] then
 data:extend({

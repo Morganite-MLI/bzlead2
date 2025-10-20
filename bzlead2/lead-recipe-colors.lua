@@ -1,4 +1,4 @@
-local util = require("__bzlead__.data-util");
+local util = require("data-util");
 
 
 

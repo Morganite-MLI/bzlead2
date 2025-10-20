@@ -1,6 +1,6 @@
 -- Titanium recipe & tech changes
 --
-local util = require("__bzlead__.data-util");
+local util = require("data-util");
 
 local leb = util.me.more_entities() and "lead-expansion-bolt" or "lead-plate"
 

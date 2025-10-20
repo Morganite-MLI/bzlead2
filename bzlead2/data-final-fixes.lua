@@ -4,7 +4,7 @@ require("lead-recipe-final-rrr")
 require("lead-recipe-final-stacking")
 
 ----
-local util = require("__bzlead__.data-util");
+local util = require("__bzlead2__.data-util");
 
 
 if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting"]) then

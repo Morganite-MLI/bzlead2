@@ -20,7 +20,7 @@ if mods["space-exploration"] then
   {
     type = "item",
     name = "lead-ingot",
-    icons = {{icon = "__bzlead__/graphics/icons/lead-ingot.png", icon_size = 128}},
+    icons = {{icon = "__bzlead2__/graphics/icons/lead-ingot.png", icon_size = 128}},
     order = "b-b",
     stack_size = 50,
     subgroup = "lead",
@@ -32,7 +32,7 @@ if mods["space-exploration"] then
     max_temperature = 600,
     base_color = {r=121, g=80, b=80},
     flow_color = {r=121, g=80, b=80},
-    icons = {{icon = "__bzlead__/graphics/icons/molten-lead.png", icon_size = 128}},
+    icons = {{icon = "__bzlead2__/graphics/icons/molten-lead.png", icon_size = 128}},
     order = "a[molten]-a",
     pressure_to_speed_ratio = 0.4,
     flow_to_energy_ratio = 0.59,
@@ -77,8 +77,8 @@ if mods["space-exploration"] then
     name = "lead-ingot-to-plate",
 
     icons = {
-      {icon = "__bzlead__/graphics/icons/lead-plate.png", icon_size = 64, icon_mipmaps = 3},
-      {icon = "__bzlead__/graphics/icons/lead-ingot.png", icon_size = 128, scale = 0.125, shift = {-8, -8}},
+      {icon = "__bzlead2__/graphics/icons/lead-plate.png", icon_size = 64, icon_mipmaps = 3},
+      {icon = "__bzlead2__/graphics/icons/lead-ingot.png", icon_size = 128, scale = 0.125, shift = {-8, -8}},
     },
     results = {
       {type="item", name = "lead-plate", amount = 10},

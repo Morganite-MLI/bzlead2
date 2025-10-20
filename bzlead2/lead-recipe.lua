@@ -1,6 +1,6 @@
 -- Lead smelting
 
-local util = require("__bzlead__.data-util");
+local util = require("data-util");
 local item_sounds = require('__base__.prototypes.item_sounds')
 
 if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting"] and not mods["IndustrialRevolution"]) then
@@ -12,10 +12,10 @@ data:extend({
     order = "d[lead-plate]",
     icons = (util.k2() and
         {
-          { icon = "__bzlead__/graphics/icons/lead-plate.png", icon_size = 64, icon_mipmaps = 3, },
-          { icon = "__bzlead__/graphics/icons/lead-ore.png", icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -8}},
+          { icon = "__bzlead2__/graphics/icons/lead-plate.png", icon_size = 64, icon_mipmaps = 3, },
+          { icon = "__bzlead2__/graphics/icons/lead-ore.png", icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -8}},
         } or {
-          { icon = "__bzlead__/graphics/icons/lead-plate.png", icon_size = 64, icon_mipmaps = 3, },
+          { icon = "__bzlead2__/graphics/icons/lead-plate.png", icon_size = 64, icon_mipmaps = 3, },
         }
 ),
     main_product = util.me.lead_plate,
@@ -59,7 +59,7 @@ data:extend({
   {
     type = "item",
     name = util.me.lead_plate,
-    icon = "__bzlead__/graphics/icons/lead-plate.png",
+    icon = "__bzlead2__/graphics/icons/lead-plate.png",
     icon_size = 64, icon_mipmaps = 3,
     subgroup = "raw-material",
     order = "b[lead-plate]",
@@ -107,7 +107,7 @@ data:extend({
     subgroup = "intermediate-product",
     rocket_capacity = 1000,
     stack_size=100,
-    icon = "__bzlead__/graphics/icons/lead-expansion-bolt.png",
+    icon = "__bzlead2__/graphics/icons/lead-expansion-bolt.png",
     icon_size = 128,
     order = "a[basic-intermediates]-e[expansion-bolt]",
     weight = 2*kg,
@@ -136,9 +136,9 @@ data:extend({
     subgroup = "vulcanus-processes",
     order = "z[casting]-d[casting-solder]",
     icons = {
-      {icon = "__bzlead__/graphics/icons/lead-expansion-bolt.png", icon_size = 128, shift={0,8}},
+      {icon = "__bzlead2__/graphics/icons/lead-expansion-bolt.png", icon_size = 128, shift={0,8}},
       {icon = "__space-age__/graphics/icons/fluid/molten-iron.png", icon_size = 64, shift={-4,-4}},
-      {icon = "__bzlead__/graphics/icons/molten-lead-sa.png", icon_size = 64, shift={4,-4}},
+      {icon = "__bzlead2__/graphics/icons/molten-lead-sa.png", icon_size = 64, shift={4,-4}},
     },
     enabled = false,
     ingredients = {
@@ -162,7 +162,7 @@ data:extend({
   {
     type = "fluid",
     name = "molten-lead",
-    icon = "__bzlead__/graphics/icons/molten-lead-sa.png",
+    icon = "__bzlead2__/graphics/icons/molten-lead-sa.png",
     subgroup = "fluid",
     order = "b[new-fluid]-b[vulcanus]-d[molten-lead]",
     default_temperature = 1500,
@@ -177,7 +177,7 @@ data:extend({
     name = "molten-lead-from-lava",
     icons = {
      {icon = "__base__/graphics/icons/stone.png", icon_size=64, shift={-8,8}},
-     {icon = "__bzlead__/graphics/icons/molten-lead-sa.png", icon_size=64, shift={8,8}},
+     {icon = "__bzlead2__/graphics/icons/molten-lead-sa.png", icon_size=64, shift={8,8}},
      {icon = "__space-age__/graphics/icons/fluid/lava.png", icon_size=64, shift={0,-8}},
     },
     category = "metallurgy",
@@ -231,8 +231,8 @@ data:extend({
     subgroup = "vulcanus-processes",
     order = "b[casting]-d[casting-lead]",
     icons = {
-      {icon = "__bzlead__/graphics/icons/lead-plate.png", size = 64, shift={-4,4}},
-      {icon = "__bzlead__/graphics/icons/molten-lead-sa.png", size = 64, shift={4,-4}},
+      {icon = "__bzlead2__/graphics/icons/lead-plate.png", size = 64, shift={-4,4}},
+      {icon = "__bzlead2__/graphics/icons/molten-lead-sa.png", size = 64, shift={4,-4}},
     },
     enabled = false,
     ingredients =
@@ -256,7 +256,7 @@ data:extend({
     type = "item",
     name = "chelated-lead",
     icons = {
-      {icon="__bzlead__/graphics/icons/lead-powder.png", icon_size = 64}
+      {icon="__bzlead2__/graphics/icons/lead-powder.png", icon_size = 64}
     },
     subgroup = "agriculture-processes",
     order = "b[agriculture]-c[lead]",
@@ -275,7 +275,7 @@ data:extend({
     order = "e[chelation]-a[lead]",
     icons = {
       {icon = "__space-age__/graphics/icons/yumako-mash.png", size=64, shift={-4,-4}},
-      {icon="__bzlead__/graphics/icons/lead-powder.png", icon_size = 64, shift={4,4}},
+      {icon="__bzlead2__/graphics/icons/lead-powder.png", icon_size = 64, shift={4,4}},
     },
     enabled = false,
     allow_productivity = true,
@@ -301,7 +301,7 @@ data:extend({
     auto_recycle_helper = false,
     icons = {
       {icon = "__base__/graphics/icons/fluid/sulfuric-acid.png", size = 64, shift={-4,-4}},
-      {icon = "__bzlead__/graphics/icons/lead-ore.png", size = 64, shift={4,4}},
+      {icon = "__bzlead2__/graphics/icons/lead-ore.png", size = 64, shift={4,4}},
     },
     enabled = false,
     allow_productivity = true,
@@ -366,7 +366,7 @@ data:extend({
     icons = (util.k2() and
         {
           { icon = "__IndustrialRevolution__/graphics/icons/64/lead-ingot.png", icon_size = 64, icon_mipmaps = 4, },
-          { icon = "__bzlead__/graphics/icons/lead-ore.png", icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -8}},
+          { icon = "__bzlead2__/graphics/icons/lead-ore.png", icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -8}},
         } or {
           { icon = "__IndustrialRevolution__/graphics/icons/64/lead-ingot.png", icon_size = 64, icon_mipmaps = 4, },
         }),
@@ -419,7 +419,7 @@ data:extend({
     { icon = util.k2assets().."/icons/items/pistol-ammo-1.png", icon_size = 64},
     { icon = "__base__/graphics/icons/iron-plate.png", icon_size = 64,
       scale=0.25, shift= {8, -6}},
-    { icon = "__bzlead__/graphics/icons/lead-plate.png",
+    { icon = "__bzlead2__/graphics/icons/lead-plate.png",
       icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -6}},
   },
 },
@@ -451,7 +451,7 @@ data:extend({
     { icon = util.k2assets().."/icons/items/pistol-ammo-1.png", icon_size = 64},
     { icon = "__base__/graphics/icons/copper-plate.png", icon_size = 64,
       scale=0.25, shift= {8, -6}},
-    { icon = "__bzlead__/graphics/icons/lead-plate.png",
+    { icon = "__bzlead2__/graphics/icons/lead-plate.png",
       icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -6}},
   },
 },
@@ -468,7 +468,7 @@ data:extend({
     { icon = util.k2assets().."/icons/ammo/rifle-magazine.png", icon_size = 64},
     { icon = "__base__/graphics/icons/iron-plate.png", icon_size = 64,
       scale=0.25, shift= {8, -6}},
-    { icon = "__bzlead__/graphics/icons/lead-plate.png",
+    { icon = "__bzlead2__/graphics/icons/lead-plate.png",
       icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -6}},
   },
 },
@@ -500,7 +500,7 @@ data:extend({
     { icon = util.k2assets().."/icons/ammo/rifle-magazine.png", icon_size = 64},
     { icon = "__base__/graphics/icons/copper-plate.png", icon_size = 64,
       scale=0.25, shift= {8, -6}},
-    { icon = "__bzlead__/graphics/icons/lead-plate.png",
+    { icon = "__bzlead2__/graphics/icons/lead-plate.png",
       icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -6}},
   },
 },
@@ -522,7 +522,7 @@ data:extend({
     { icon = "__base__/graphics/icons/firearm-magazine.png", icon_size = 64},
     { icon = "__base__/graphics/icons/iron-plate.png", icon_size = 64,
       scale=0.25, shift= {8, -8}},
-    { icon = "__bzlead__/graphics/icons/lead-plate.png",
+    { icon = "__bzlead2__/graphics/icons/lead-plate.png",
       icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -8}},
   },
 },
@@ -556,7 +556,7 @@ data:extend({
     { icon = "__base__/graphics/icons/firearm-magazine.png", icon_size = 64},
     { icon = "__base__/graphics/icons/copper-plate.png", icon_size = 64,
       scale=0.25, shift= {8, -8}},
-    { icon = "__bzlead__/graphics/icons/lead-plate.png",
+    { icon = "__bzlead2__/graphics/icons/lead-plate.png",
       icon_size = 64, icon_mipmaps = 3, scale=0.25, shift= {-8, -8}},
   },
 },

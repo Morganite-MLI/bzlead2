@@ -20,7 +20,7 @@ if mods["space-age"] then
       {
         {icon="__space-age__/graphics/icons/metallic-asteroid-crushing.png", size=64},
         {icon="__base__/graphics/icons/iron-ore.png", size=64, scale=0.25, shift={-8,0}},
-        {icon="__bzlead__/graphics/icons/lead-ore.png", size=64, scale=0.25, shift={8,0}},
+        {icon="__bzlead2__/graphics/icons/lead-ore.png", size=64, scale=0.25, shift={8,0}},
       },
       category = "crushing",
       subgroup="space-crushing",

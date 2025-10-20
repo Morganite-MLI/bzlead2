@@ -1,6 +1,6 @@
 local me = {}
 
-me.name = "bzlead"
+me.name = "bzlead2"
 me.resources = {{"lead-ore", "nauvis"}}
 me.fluid_mining = false
 me.lead_ore = "lead-ore"

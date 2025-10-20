@@ -1,4 +1,4 @@
-local leadutil = require("__bzlead__.data-util");
+local leadutil = require("data-util");
 require("data-util")
 
 if leadutil.me.more_entities() and data.raw.item["lead-plate"] then
@@ -7,7 +7,7 @@ data:extend({
   {
     type = "item",
     name = "lead-chest",
-    icon = "__bzlead__/graphics/icons/lead-chest.png",
+    icon = "__bzlead2__/graphics/icons/lead-chest.png",
     icon_size = 64, icon_mipmaps = 3,
     subgroup = "storage",
     order = "a[items]-az[lead-chest]",
@@ -24,7 +24,7 @@ data:extend({
 {
     type = "container",
     name = "lead-chest",
-    icon = "__bzlead__/graphics/icons/lead-chest.png",
+    icon = "__bzlead2__/graphics/icons/lead-chest.png",
     icon_size = 64, icon_mipmaps = 3,
     flags = {"placeable-neutral", "player-creation"},
     minable = {mining_time = 0.2, result = "lead-chest"},
@@ -55,7 +55,7 @@ data:extend({
       layers =
       {
         {
-            filename = "__bzlead__/graphics/entity/hr-lead-chest.png",
+            filename = "__bzlead2__/graphics/entity/hr-lead-chest.png",
             priority = "extra-high",
             width = 66,
             height = 76,
@@ -63,7 +63,7 @@ data:extend({
             scale = 0.5
         },
         {
-            filename = "__bzlead__/graphics/entity/hr-lead-chest-shadow.png",
+            filename = "__bzlead2__/graphics/entity/hr-lead-chest-shadow.png",
             priority = "extra-high",
             width = 110,
             height = 50,
@@ -80,7 +80,7 @@ data:extend({
   {
     type = "corpse",
     name = "lead-chest-remnants",
-    icon = "__bzlead__/graphics/icons/lead-chest.png",
+    icon = "__bzlead2__/graphics/icons/lead-chest.png",
     icon_size = 64, icon_mipmaps = 3,
     flags = {"placeable-neutral", "building-direction-8-way", "not-on-map"},
     subgroup = "storage-remnants",
@@ -95,7 +95,7 @@ data:extend({
     hidden_in_factoriopedia = true,
     animation =
     {
-        filename = "__bzlead__/graphics/entity/hr-lead-chest-remnants.png",
+        filename = "__bzlead2__/graphics/entity/hr-lead-chest-remnants.png",
         line_length = 1,
         width = 126,
         height = 78,

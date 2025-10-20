@@ -14,7 +14,7 @@ data:extend(
         icon_size = 256,
       },
       {
-        icon = "__bzlead__/graphics/icons/lead-ore.png",
+        icon = "__bzlead2__/graphics/icons/lead-ore.png",
         icon_size = 64, icon_mipmaps = 3,
         scale = 1.25,
       }

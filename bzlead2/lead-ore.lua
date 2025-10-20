@@ -1,5 +1,5 @@
 local resource_autoplace = require('resource-autoplace')
-local util = require("__bzlead__.data-util");
+local util = require("data-util");
 local item_sounds = require('__base__.prototypes.item_sounds')
 
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["lead-ore"] = {}
@@ -29,7 +29,7 @@ data:extend({
     icon_size = 64, icon_mipmaps = 3,
     category="basic-solid",
     name = "lead-ore",
-    icon = "__bzlead__/graphics/icons/lead-ore.png",
+    icon = "__bzlead2__/graphics/icons/lead-ore.png",
     flags = {"placeable-neutral"},
     order="a-b-a",
     map_color = {r=0.35, g=0.10, b=0.10},
@@ -57,7 +57,7 @@ data:extend({
     stages =
     {
       sheet = {
-        filename = "__bzlead__/graphics/entity/ores/hr-lead-ore.png",
+        filename = "__bzlead2__/graphics/entity/ores/hr-lead-ore.png",
         priority = "extra-high",
         size = 128,
         frame_count = 8,
@@ -70,12 +70,12 @@ data:extend({
       type = "item",
       name = "lead-ore",
       icon_size = 64, icon_mipmaps = 3,
-      icon = "__bzlead__/graphics/icons/lead-ore.png",
+      icon = "__bzlead2__/graphics/icons/lead-ore.png",
       pictures = {
-        {filename="__bzlead__/graphics/icons/lead-ore.png", size=64, scale=0.5},
-        {filename="__bzlead__/graphics/icons/lead-ore-1.png", size=64, scale=0.5},
-        {filename="__bzlead__/graphics/icons/lead-ore-2.png", size=64, scale=0.5},
-        {filename="__bzlead__/graphics/icons/lead-ore-3.png", size=64, scale=0.5},
+        {filename="__bzlead2__/graphics/icons/lead-ore.png", size=64, scale=0.5},
+        {filename="__bzlead2__/graphics/icons/lead-ore-1.png", size=64, scale=0.5},
+        {filename="__bzlead2__/graphics/icons/lead-ore-2.png", size=64, scale=0.5},
+        {filename="__bzlead2__/graphics/icons/lead-ore-3.png", size=64, scale=0.5},
       },
       subgroup = "raw-resource",
       order = "t-c-a",

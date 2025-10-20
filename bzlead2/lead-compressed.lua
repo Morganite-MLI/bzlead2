@@ -29,7 +29,7 @@ if simpleCompress then
           } or {
             {type="item", name = "lead-plate", amount=simpleCompress.CompressedSmeltAmount},
           }
-      leadRecipe.icons = {{ icon = "__bzlead__/graphics/icons/lead-plate.png", icon_size = 64 }}
+      leadRecipe.icons = {{ icon = "__bzlead2__/graphics/icons/lead-plate.png", icon_size = 64 }}
       leadRecipe.subgroup = "raw-material"
       leadRecipe.order = "d[lead-plate]"
     end

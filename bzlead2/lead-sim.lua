@@ -11,7 +11,7 @@
 if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting"]) then
 data.raw["utility-constants"]["default"].main_menu_simulations["lead-ammo"] = {
   checkboard = false,
-  save = "__bzlead__/menu-simulations/lead-ammo-sim.zip", length = 15*60,
+  save = "__bzlead2__/menu-simulations/lead-ammo-sim.zip", length = 15*60,
   init =
   [[
     local logo = game.surfaces.nauvis.find_entities_filtered{
