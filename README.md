@@ -3,7 +3,6 @@
 **Compatibility with Space Age is explicitly excluded. Stick to the original mod for Space Age.**
 
 # Lead
-
 This mod adds lead ore and lead plates to the base game, and optionally lead expansion bolts. Lead is an early game resource. It's meant to make the early game a little more challenging without fundamentally changing it. It also adds small amounts of complexity later in the game. Lead can be mined without fluid and by hand. Smelting lead ore will yield lead plates, with (optionally) copper ore as a byproduct.
 
 Lead is common near the starting area, but does not scale as much with distance as other resources.
