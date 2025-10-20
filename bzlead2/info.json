@@ -8,7 +8,7 @@
   "homepage": "https://discord.gg/ufvFUJtVwk",
   "dependencies": [
     "base >= 2.0.0",
-    "? bzsilicon",
+    "? bzsilicon2",
     "? hot-metals",
     "? space-exploration",
     "? Krastorio2",

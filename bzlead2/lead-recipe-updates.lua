@@ -32,7 +32,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
   util.add_ingredient("large-electric-pole", leb, 2) --modded
   util.add_ingredient("substation", leb, 4)
   util.replace_some_ingredient("electric-furnace", "steel-plate", 2, leb, 4)
-  if not (mods.bzsilicon and util.has_ingredient("solar-panel", "solar-cell")) then
+  if not (mods["bzsilicon2"] and util.has_ingredient("solar-panel", "solar-cell")) then
     util.add_ingredient("solar-panel", "lead-plate", 5)
   end
 
