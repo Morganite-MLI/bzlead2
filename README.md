@@ -1,22 +1,23 @@
+**This is an unofficial forked version and it stays until Brevven takes over again.**
+
+**Compatibility with Space Age is explicitly excluded. Stick to the original mod for Space Age.**
+
 # Lead
 
-[factorio mod page](https://mods.factorio.com/mod/bzlead)
+This mod adds lead ore and lead plates to the base game, and optionally lead expansion bolts. Lead is an early game resource. It's meant to make the early game a little more challenging without fundamentally changing it. It also adds small amounts of complexity later in the game. Lead can be mined without fluid and by hand. Smelting lead ore will yield lead plates, with (optionally) copper ore as a byproduct.
 
-Adds lead ore and plates to the base game, an early-game resource.
-Modifies ammunition, pipes, batteries and a few other things. Further mod compatibility is planned.
+Lead is common near the starting area, but does not scale as much with distance as other resources.
 
-## Version History
-See changelog.txt
+If you enjoy vanilla Factorio but want something a little bit more complex, try out this mod! See Titanium for a similar mod with more of a "mid game" focus.
 
-## Created by
-
-- [brevven](https://mods.factorio.com/user/brevven) (code, design, graphics)
+## Credits
+- Brevven ([Original mod](https://mods.factorio.com/mod/bzcarbon))
+- [cackling fiend](https://mods.factorio.com/user/cackling.fiend) (mod integrations and maintenance)
 - [snouz](https://github.com/snouz) (graphics)
 
 ### Compatibility & bug fixes
 - [nihilistzsche](https://github.com/nihilistzsche)
 - [orangedude27](https://github.com/orangedude27)
-
 
 ### Localization
 - [Sakuro](https://github.com/sakuro) (ja)

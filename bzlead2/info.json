@@ -1,24 +1,23 @@
 {
-    "name": "bzlead2",
-    "version": "2.0.29",
-    "factorio_version": "2.0",
-    "title": "Lead",
-    "author": "Brevven",
-    "contact": "",
-    "homepage": "",
-    "dependencies": [
-      "base >= 2.0.0",
-      "? space-age",
-      "? bzsilicon",
-      "? hot-metals",
-      "? space-exploration",
-      "? Krastorio2",
-      "? Krastorio2-spaced-out",
-      "? Rich-Rocks-Requiem",
-      "? 248k-Redux",
-      "? tenebris",
-      "? deadlock-beltboxes-loaders",
-      "? DeadlockCrating"
-    ],
-    "description": "Adds lead ore to the base game as an early game resource.\n\nLead is used in ammunition, pipes, batteries and more. Compatible with Space Age, RSO, and other mods.\n\nA standalone piece of BZ Mods, with graphics by snouz."
+  "name": "bzlead2",
+  "version": "2.0.29",
+  "factorio_version": "2.0",
+  "title": "Lead",
+  "description": "Adds lead ore to the base game as an early game resource.\n\nLead is used in ammunition, pipes, batteries and more.",
+  "author": "Brevven, cackling fiend",
+  "homepage": "https://discord.gg/ufvFUJtVwk",
+  "dependencies": [
+    "base >= 2.0.0",
+    "? bzsilicon",
+    "? hot-metals",
+    "? space-exploration",
+    "? Krastorio2",
+    "? Krastorio2-spaced-out",
+    "? Rich-Rocks-Requiem",
+    "? 248k-Redux",
+    "? tenebris",
+    "? deadlock-beltboxes-loaders",
+    "? DeadlockCrating",
+    "! space-age"
+  ]
 }
