@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.0.31
+Date: 20.02.2026
+  Changes:
+    - Changed en locale for Lead ore so ore patches will show up when searching for "lead ore" (thanks Kejser Kagespiser)
+---------------------------------------------------------------------------------------------------
 Version: 2.0.30
 Date: 21.10.2025
   Changes:
