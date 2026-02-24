@@ -1,6 +1,6 @@
 local util = require("data-util");
 
-local pb2 = "fu_lead_item"
+local pb2 = "fu_lead"
 
 
 if mods["248k-Redux"] then
@@ -14,7 +14,7 @@ end
 util.remove_raw("item", pb2)
 
 -- Update 248k titanium production chain to include titanium ore
-util.add_ingredient("fu_pure_ore_recipe", "lead-ore", 5)
-util.add_to_product("fu_pure_ore_recipe", "fi_materials_pure_lead", 5)
+util.add_ingredient("fu_pure_ore", "lead-ore", 5)
+util.add_to_product("fu_pure_ore", "fu_pure_lead", 5)
 
 end
