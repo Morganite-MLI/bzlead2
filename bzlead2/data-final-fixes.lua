@@ -41,3 +41,4 @@ if mods["space-exploration"] then
 end
 
 util.size_recycler_output()
+util.redo_recycling()
