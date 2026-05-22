@@ -6,7 +6,7 @@ if mods["space-exploration"] then
   se_delivery_cannon_recipes[util.me.lead_plate] = {name= util.me.lead_plate}
   util.se_landfill({ore="lead-ore"})
 
-  util.se_matter({ore="lead-ore", energy_required=1, quant_out=10, stream_out=60})
+  util.se_matter({ore="lead-ore", energy_required=1, quant_out=10, stream_out=600})
   data:extend({
   {
     type = "item-subgroup",
