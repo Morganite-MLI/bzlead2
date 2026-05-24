@@ -92,22 +92,6 @@ util.add_to_product("se-experimental-alloys-data", "se-experimental-alloys-data"
 util.add_to_product("se-experimental-alloys-data", "se-scrap", 1)
 util.add_to_ingredient("se-experimental-alloys-data", "se-empty-data", 1)
 
-
-
-if mods["WeaponPack"] then
-  util.replace_ingredient("9x18", "iron-plate", "lead-plate")
-  util.replace_some_ingredient("9x19", "iron-plate", 1, "lead-plate", 1)
-  util.replace_some_ingredient("7,62x25", "iron-plate", 9, "lead-plate", 9)
-  util.replace_some_ingredient("7,62x51", "iron-plate", 11, "lead-plate", 11)
-  util.replace_some_ingredient("5,56x45", "iron-plate", 9, "lead-plate", 9)
-  util.replace_some_ingredient("5,45x39", "iron-plate", 7, "lead-plate", 7)
-  util.replace_some_ingredient("5,7x28", "iron-plate", 7, "lead-plate", 7)
-  util.replace_some_ingredient("5,7 × 28", "iron-plate", 7, "lead-plate", 7)
-  util.replace_some_ingredient("357", "iron-plate", 9, "lead-plate", 9)
-  util.replace_some_ingredient("45acp", "iron-plate", 7, "lead-plate", 7)
-  util.replace_some_ingredient("12gauge", "iron-plate", 3, "lead-plate", 3)
-end
-
 if mods["More_Ammo"] then
   util.replace_ingredient("sp-ammo-recipe", "iron-plate", "lead-plate")
 end
