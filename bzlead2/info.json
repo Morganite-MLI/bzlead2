@@ -1,14 +1,14 @@
 {
   "name": "bzlead2",
-  "version": "2.1.3",
-  "factorio_version": "2.0",
+  "version": "3.1.1",
+  "factorio_version": "2.1",
   "title": "Lead - Legacy",
   "description": "Adds lead ore to the base game as an early game resource.\n\nLead is used in ammunition, pipes, batteries and more.",
   "author": "Brevven, cackling fiend, Morganite",
   "homepage": "https://discord.gg/ufvFUJtVwk",
   "dependencies": [
     "base >= 2.0.0",
-    "bzlib >= 1.2.3",
+    "bzlib >= 2.1.2",
     "? bzsilicon2",
     "? hot-metals",
     "? space-exploration",

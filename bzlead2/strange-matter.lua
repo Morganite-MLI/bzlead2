@@ -17,7 +17,7 @@ data:extend({
     energy_required = 1,
     ingredients = {{type="fluid", name="strange-matter", amount = 1}},
     results = {{ type = "item", name = ore, amount = 1 }},
-    category = "crafting-with-fluid",
+    categories = {"crafting-with-fluid"},
     subgroup = "synthesis",
   },
   {

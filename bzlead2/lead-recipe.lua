@@ -8,7 +8,7 @@ data:extend({
   {
     type = "recipe",
     name = util.me.lead_plate,
-    category = "smelting",
+    categories = {"smelting"},
     order = "d[lead-plate]",
     icons = (util.k2() and
         {
@@ -37,8 +37,8 @@ data:extend({
     energy_required = 6.4,
     ingredients = {util.item("lead-ore", 2)},
     results = util.me.byproduct() and {
-      {type="item", name = util.me.lead_plate, amount=2, probability=5/6},
-      {type="item", name = "copper-ore", amount=1, probability=1/3},
+      {type="item", name = util.me.lead_plate, amount=2, independent_probability=5/6},
+      {type="item", name = "copper-ore", amount=1, independent_probability=1/3},
     } or {
       {type="item", name = util.me.lead_plate, amount=2},
     },
@@ -119,7 +119,7 @@ data:extend({
     type = "recipe",
     name = "lead-expansion-bolt",
     order = "a[basic-intermediates]-e[expansion-bolt]",
-    category = "crafting",
+    categories = {"crafting"},
     enabled = true,
     ingredients = {util.item("lead-plate"), util.item("iron-plate")},
     energy_required = 1,
@@ -132,7 +132,7 @@ data:extend({
   {
     type = "recipe",
     name = "casting-lead-expansion-bolt",
-    category = "metallurgy",
+    categories = {"metallurgy"},
     subgroup = "vulcanus-processes",
     order = "z[casting]-d[casting-solder]",
     icons = {
@@ -180,7 +180,7 @@ data:extend({
      {icon = "__bzlead2__/graphics/icons/molten-lead-sa.png", icon_size=64, shift={8,8}},
      {icon = "__space-age__/graphics/icons/fluid/lava.png", icon_size=64, shift={0,-8}},
     },
-    category = "metallurgy",
+    categories = {"metallurgy"},
     subgroup = "vulcanus-processes",
     order = "a[melting]-a[lava-d]",
     auto_recycle = false,
@@ -205,7 +205,7 @@ data:extend({
   {
     type = "recipe",
     name = "molten-lead",
-    category = "metallurgy",
+    categories = {"metallurgy"},
     subgroup = "vulcanus-processes",
     order = "a[melting]-d[molten-lead]",
     auto_recycle = false,
@@ -227,7 +227,7 @@ data:extend({
   {
     type = "recipe",
     name = "casting-lead",
-    category = "metallurgy",
+    categories = {"metallurgy"},
     subgroup = "vulcanus-processes",
     order = "b[casting]-d[casting-lead]",
     icons = {
@@ -270,7 +270,7 @@ data:extend({
   {
     type = "recipe",
     name = "chelated-lead",
-    category = "organic-or-hand-crafting",
+    categories = {"organic-or-hand-crafting"},
     subgroup = "agriculture-processes",
     order = "e[chelation]-a[lead]",
     icons = {
@@ -294,7 +294,7 @@ data:extend({
   {
     type = "recipe",
     name = "lead-dechelation",
-    category = "organic-or-hand-crafting",
+    categories = {"organic-or-hand-crafting"},
     subgroup = "agriculture-processes",
     order = "e[chelation]-a[lead]",
     auto_recycle = false,
@@ -338,7 +338,7 @@ data:extend({
   {
     type = "recipe",
     name = "lead-lithium-eutectic",
-    category = "metallurgy",
+    categories = {"metallurgy"},
     auto_recycle = false,
     energy_required = 10,
     ingredients = {
@@ -360,7 +360,7 @@ data:extend({
   {
     type = "recipe",
     name = "bz-lead-ingot",
-    category = "smelting",
+    categories = {"smelting"},
     subgroup = "raw-material",
     order = "d[lead-plate]",
     icons = (util.k2() and
@@ -385,8 +385,8 @@ data:extend({
           energy_required = 6.4,
           ingredients = {{ type = "item", name = "lead-ore", amount = 2 }},
           results = {
-            {type="item", name = "lead-ingot", amount=2, probability=5/6},
-            {type="item", name = "copper-ore", amount=1, probability=1/3},
+            {type="item", name = "lead-ingot", amount=2, independent_probability=5/6},
+            {type="item", name = "copper-ore", amount=1, independent_probability=1/3},
           }
         }),
     expensive =
@@ -395,8 +395,8 @@ data:extend({
       energy_required = 12.8,
       ingredients = {{ type = "item", name = "lead-ore", amount = 4 }},
       results = {
-        {type="item", name = "lead-ingot", amount=2, probability=5/6},
-        {type="item", name = "copper-ore", amount=2, probability=1/3},
+        {type="item", name = "lead-ingot", amount=2, independent_probability=5/6},
+        {type="item", name = "copper-ore", amount=2, independent_probability=1/3},
       }
     }
   },
@@ -409,7 +409,7 @@ data:extend({
 {
   type = "recipe",
   name = "firearm-magazine-iron-lead",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a01[pistol-magazine]-i",
   energy_required = 1,
   ingredients = {util.item("lead-plate", 2), util.item("iron-plate", 3)},
@@ -426,7 +426,7 @@ data:extend({
 {
   type = "recipe",
   name = "firearm-magazine-iron-only",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a01[pistol-magazine]-io",
   energy_required = 0.5,
   ingredients = {util.item("iron-plate", 3)},
@@ -441,7 +441,7 @@ data:extend({
 {
   type = "recipe",
   name = "firearm-magazine-copper-lead",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a01[pistol-magazine]-lc",
   energy_required = 0.5,
   ingredients = {util.item("lead-plate", 1), util.item("copper-plate", 1)},
@@ -458,7 +458,7 @@ data:extend({
 {
   type = "recipe",
   name = "rifle-magazine-iron-lead",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a03[rifle-magazine]-i",
   energy_required = 2,
   ingredients = {util.item("lead-plate", 2), util.item("iron-plate", 3), util.item("copper-plate", 2)},
@@ -475,7 +475,7 @@ data:extend({
 {
   type = "recipe",
   name = "rifle-magazine-iron",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a03[rifle-magazine]-io",
   energy_required = 1,
   ingredients = {util.item("iron-plate", 4), util.item("copper-plate", 1)},
@@ -490,7 +490,7 @@ data:extend({
 {
   type = "recipe",
   name = "rifle-magazine-copper-lead",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a03[rifle-magazine]-lc",
   energy_required = 1,
   ingredients = {util.item("lead-plate", 3), util.item("copper-plate", 1)},
@@ -511,7 +511,7 @@ data:extend({
 {
   type = "recipe",
   name = "firearm-magazine-iron-lead",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a[firearm-magazine]-i",
   energy_required = data.raw.recipe["firearm-magazine"].energy_required * 2,
   ingredients = {util.item("lead-plate", 4), util.item("iron-plate", 5)},
@@ -529,7 +529,7 @@ data:extend({
 {
   type = "recipe",
   name = "firearm-magazine-iron-only",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a[firearm-magazine]-io",
   energy_required = data.raw.recipe["firearm-magazine"].energy_required,
   ingredients = {util.item("iron-plate", 5)},
@@ -545,7 +545,7 @@ data:extend({
 {
   type = "recipe",
   name = "firearm-magazine-copper-lead",
-  category = "crafting",
+  categories = {"crafting"},
   order = "a[basic-clips]-a[firearm-magazine]-c",
   energy_required = data.raw.recipe["firearm-magazine"].energy_required,
   ingredients = {util.item("lead-plate", 3), util.item("copper-plate", 1)},

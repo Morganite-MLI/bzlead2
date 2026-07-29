@@ -41,7 +41,7 @@ if mods["space-exploration"] then
   },
   {
     type = "recipe",
-    category = "smelting",
+    categories = {"smelting"},
     name = "molten-lead",
     main_product = "molten-lead",
     subgroup = "lead",
@@ -61,7 +61,7 @@ if mods["space-exploration"] then
   {
     type = "recipe",
     name = "lead-ingot",
-    category = "casting",
+    categories = {"casting"},
     results = {{type="item", name="lead-ingot", amount=1}},
     energy_required = 25,
     ingredients = {
@@ -73,7 +73,7 @@ if mods["space-exploration"] then
   },
   {
     type = "recipe",
-    category = "crafting",
+    categories = {"crafting"},
     name = "lead-ingot-to-plate",
 
     icons = {
