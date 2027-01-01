@@ -63,7 +63,7 @@ local leb = util.me.more_entities() and "lead-expansion-bolt" or "lead-plate"
               icon = "__bzlead2__/graphics/icons/lead-powder.png",
               icon_size = 64, icon_mipmaps = 3,
               categories = {"mashering"},
-              subgroup = "",
+              subgroup = "plates-dust",
               order = "d[lead-plate]",
               energy_required = 3.2,
               enabled = true,
@@ -126,6 +126,139 @@ local leb = util.me.more_entities() and "lead-expansion-bolt" or "lead-plate"
         util.replace_some_ingredient(item..mk, "iron-plate", 2, leb, 2)
       end
       util.replace_some_ingredient("5d-gun-turret-sniper-"..mk, "steel-plate", 1, leb, 1)
+    end
+
+  end
+
+
+end
+
+if mods["dimensional-engineering-core"] then
+local leb = util.me.more_entities() and "lead-expansion-bolt" or "lead-plate"
+
+  data.raw.item["lead-plate"].subgroup = "plates-plates"
+  data.raw.recipe["lead-plate"].subgroup = "plates-plates"
+  data.raw.item["lead-ore"].subgroup = "plates-ore"
+
+  if mods["dimensional-engineering-resources"] then
+    -- Industrial furnace
+    data:extend({
+      {
+        type = "recipe",
+        name = "lead-plate-industrial-ore",
+        categories = {"industrial-furnace"},
+        subgroup = "plates-industrial-ore",
+        order = "ad[lead-plate]",
+        icon = "__bzlead2__/graphics/icons/lead-plate.png",
+        icon_size = 64, icon_mipmaps = 3,
+        enabled = true,
+        energy_required = 65,
+        ingredients = {util.item("lead-ore", 85)},
+        results = {util.item(util.me.lead_plate, 100)},
+        main_product = util.me.lead_plate,
+        localised_name = {"item-name.lead-plate"},
+      }
+    })
+
+    -- Lead dust
+    data:extend(
+      {
+          {
+              type = "item",
+              name = "lead-dust",
+              subgroup = "plates-dust",
+              order = "d[lead-plate]",
+              icon = "__bzlead2__/graphics/icons/lead-powder.png",
+              icon_size = 64, icon_mipmaps = 3,
+              stack_size = 200
+          },
+          {
+              type = "recipe",
+              name = "lead-plate-dust",
+              icon = "__bzlead2__/graphics/icons/lead-plate.png",
+              icon_size = 64, icon_mipmaps = 3,
+              subgroup = "plates-plates2",
+              order = "d[lead-plate]",
+              categories = {"smelting"},
+              energy_required = 3.2,
+              enabled = true,
+              ingredients = {
+                  util.item("lead-dust", 1)
+              },
+              results = {util.item(util.me.lead_plate)},
+              main_product = util.me.lead_plate,
+              localised_name = {"item-name.lead-plate"},
+          },
+          {
+              type = "recipe",
+              name = "lead-dust",
+              main_product = "lead-dust",
+              icon = "__bzlead2__/graphics/icons/lead-powder.png",
+              icon_size = 64, icon_mipmaps = 3,
+              categories = {"mashering"},
+              subgroup = "plates-dust",
+              order = "d[lead-plate]",
+              energy_required = 3.2,
+              enabled = true,
+              ingredients = {
+                  util.item("lead-ore", 1)
+              },
+              results = {
+                {type="item", name = "lead-dust", amount=2},
+              }
+          },
+          {
+            type = "recipe",
+            name = "lead-plate-industrial-dust",
+            categories = {"industrial-furnace"},
+            subgroup = "plates-industrial-dust",
+            order = "ad[lead-plate]",
+            icon = "__bzlead2__/graphics/icons/lead-plate.png",
+            icon_size = 64, icon_mipmaps = 3,
+            enabled = true,
+            energy_required = 65,
+            ingredients = {util.item("lead-dust", 85)},
+            results = {util.item(util.me.lead_plate, 100)},
+            localised_name = {"item-name.lead-plate"},
+          }
+    })
+    local mks = {"01", "02", "03", "04", "05", "06", "07", "08", "09", "10"}
+    local items = {"dimensional-engineering-masher-"}
+    for i, mk in pairs(mks) do
+      for j, item in pairs(items) do 
+        util.add_ingredient(item..mk, "lead-plate", 2)
+      end
+    end
+  end
+
+  if mods["dimensional-engineering-energy"] then
+    local mks = {"02", "03", "04", "05", "06", "07", "08", "09", "10"}
+    local items = {"dimensional-engineering-substation-", "dimensional-engineering-big-electric-pole-", "dimensional-engineering-solar-panel-"}
+    for i, mk in pairs(mks) do
+      for j, item in pairs(items) do 
+        util.add_ingredient(item..mk, leb, 2)
+      end
+    end
+  end
+
+  if mods["dimensional-engineering-energy"] then
+    local mks = {"02", "03", "04", "05", "06", "07", "08", "09", "10"}
+    local items = {"dimensional-engineering-solar-panel-"}
+    for i, mk in pairs(mks) do
+      for j, item in pairs(items) do 
+        util.replace_ingredient(item..mk, "copper-plate", "lead-plate")
+      end
+    end
+  end
+
+  if mods["dimensional-engineering-battlefield"] then
+    local mks = {"01", "02", "03", "04", "05", "06", "07", "08", "09", "10"}
+    local items = {"dimensional-engineering-gun-turret-", "dimensional-engineering-gun-turret-big-", "dimensional-engineering-gun-turret-small-"}
+    for i, mk in pairs(mks) do
+      for j, item in pairs(items) do 
+        util.replace_some_ingredient(item..mk, "iron-plate", 2, leb, 2)
+      end
+      util.replace_some_ingredient("dimensional-engineering-gun-turret-sniper-"..mk, "steel-plate", 1, leb, 1)
     end
 
   end
